@@ -2,8 +2,12 @@
 
 **ACE** is an original mobile-first MOBA project. This repository currently contains the first playable milestone: an offline, single-player 2D combat prototype designed for touchscreens.
 
-## Prototype v0.2
+## Prototype v0.3
 - Hero selection: Auron (Tank), Nyx (Assassin), and Elysia (Mage), each with distinct health, speed, and attack stats\n- Auron, the Guardian (starter hero)
+- Allied and enemy minion waves that spawn during the match
+- Allied minions advance and skirmish with enemy minions
+- Enemy lane tower with health and automatic defense fire
+- Tower-first objective: destroy the tower before damaging the enemy core
 - Touch joystick movement
 - Basic attack, two skills, and an ultimate
 - Enemy AI that approaches and attacks the player
